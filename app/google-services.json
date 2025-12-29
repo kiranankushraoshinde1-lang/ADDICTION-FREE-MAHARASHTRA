@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645578950863",
+    "project_id": "addiction-free-maharashtra",
+    "storage_bucket": "addiction-free-maharashtra.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645578950863:android:861728d4a2550c33e24fba",
+        "android_client_info": {
+          "package_name": "com.vyasanmukt.maharashtra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt4mz1yk6wMqGfJLygVGfumBS0vOW1FDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
